@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <style>
+        body{
+            background-color: lightgoldenrodyellow;
+            font-family: algerian;
+        }
+        .jumbotron{
+            background-color:lightblue;
+            text-align: center;
+        }
+        .jumbotron h1{
+            color:darkblue;
+        }
+        p{
+            font-weight: bold;
+            margin:5px;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="jumbotron jumbotron-fluid">
+        <h1>my science lab</h1>
+        <p>welcome to my science laboratory</p>
+        <button class="btn btn-primary p-4 m-4">physics</button>
+        <button class="btn btn-danger p-4 m-4">chemistry</button>
+        <button class="btn btn-success p-4 m-4">biology</button>
+        <button class="btn btn-info p-4 m-4">maths</button>
+
+
+    </div>
+    <div class="container">
+        <p>chemistry<span class="badge badge-warning">7 experiments pending</span></p>
+        <p>physics<span class="badge badge-success">4 experiments pending</span></p>
+    </div>
+    <div class="container">
+        <h1>progress for each subject </h1>
+        <p>chemistry</p>
+        <div class="progress">
+            <div class="progress-bar bg-primary" style="width:90%">90%finished</div>
+            
+        </div>
+        <p>biology</p>
+        <div class="progress">
+            <div class="progress-bar bg-warning" style="width:40%">40%finished</div>
+    </div>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+</body>
+</html>
